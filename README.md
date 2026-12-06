@@ -47,7 +47,7 @@ This project aims to automate the complete procurement process, from employee re
 
 The exported n8n workflow is included in this repository:
 
-`autonomous-procurement.json`
+`B1: Autonomous Procurement (Sheet Manual Approval).json`
 
 Import the JSON file into n8n to explore and configure the workflow.
 
